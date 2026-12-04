@@ -278,7 +278,6 @@ export function QuizPage() {
               transition={{ duration: 0.28, ease: 'easeOut' }}
             >
               <div className={styles.logoPanel} style={{ '--accent': question.brand.accent } as CSSProperties}>
-                <span className={styles.logoPanelGrid} aria-hidden="true" />
                 <span className={styles.logoPanelRing} aria-hidden="true" />
                 <span className={styles.logoPanelRingTwo} aria-hidden="true" />
                 <span className={styles.questionLabel}>Чей это логотип?</span>

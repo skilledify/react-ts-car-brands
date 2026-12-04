@@ -42,10 +42,7 @@
     text-transform: uppercase;
 
     span {
-      background: linear-gradient(100deg, #ffffff, var(--teal-bright) 55%, #00a293);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      color: var(--teal-bright);
     }
   }
 
@@ -137,7 +134,7 @@
     position: absolute;
     inset: 12%;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(0, 210, 190, 0.18), transparent 65%);
+    background: rgba(0, 210, 190, 0.18);
     filter: blur(35px);
     z-index: -1;
   }
@@ -171,9 +168,7 @@
   height: clamp(140px, 26vw, 208px);
   border: 1px solid rgba(46, 242, 214, 0.32);
   border-radius: 38%;
-  background:
-    radial-gradient(circle at 50% 30%, rgba(46, 242, 214, 0.18), transparent 65%),
-    linear-gradient(150deg, #0f2024, #060d10);
+  background: #0f2024;
   box-shadow:
     0 30px 80px rgba(0, 0, 0, 0.45),
     0 0 60px rgba(0, 210, 190, 0.12),
@@ -371,22 +366,8 @@
   padding: 28px;
   border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--line));
   border-radius: 30px;
-  background:
-    radial-gradient(75% 65% at 50% 55%, color-mix(in srgb, var(--accent) 17%, transparent), transparent 70%),
-    linear-gradient(155deg, #0d1a1e 0%, #060d10 100%);
+  background: color-mix(in srgb, var(--accent) 8%, #0d1a1e);
   isolation: isolate;
-}
-
-.logoPanelGrid {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.026) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.026) 1px, transparent 1px);
-  background-size: 36px 36px;
-  mask-image: radial-gradient(circle, black, transparent 76%);
-  -webkit-mask-image: radial-gradient(circle, black, transparent 76%);
 }
 
 .logoPanelRing,
@@ -469,9 +450,7 @@
   padding: clamp(22px, 3vw, 34px);
   border: 1px solid var(--line);
   border-radius: 30px;
-  background:
-    radial-gradient(100% 80% at 50% 0%, rgba(0, 210, 190, 0.055), transparent 62%),
-    rgba(8, 16, 19, 0.72);
+  background: rgba(8, 16, 19, 0.72);
   backdrop-filter: blur(16px);
 
   h2 {
@@ -707,9 +686,7 @@
   padding: clamp(28px, 5vw, 50px);
   border: 1px solid rgba(46, 242, 214, 0.25);
   border-radius: 32px;
-  background:
-    radial-gradient(80% 60% at 50% 0%, rgba(0, 210, 190, 0.16), transparent 65%),
-    linear-gradient(155deg, #0e1b1f 0%, #060d10 100%);
+  background: color-mix(in srgb, var(--teal) 8%, #0e1b1f);
   box-shadow:
     0 40px 100px rgba(0, 0, 0, 0.5),
     inset 0 1px 0 rgba(255, 255, 255, 0.05);
@@ -741,7 +718,7 @@
   width: 420px;
   height: 420px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(0, 210, 190, 0.2), transparent 65%);
+  background: rgba(0, 210, 190, 0.2);
   filter: blur(20px);
   transform: translateX(-50%);
 }

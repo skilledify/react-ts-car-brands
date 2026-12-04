@@ -67,10 +67,7 @@
 .titleAccent {
   display: inline-block;
   padding-right: 0.06em;
-  background: linear-gradient(102deg, #ffffff 2%, var(--teal-bright) 42%, #00d2be 78%, #0b8f85 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--teal-bright);
   filter: drop-shadow(0 12px 38px rgba(0, 210, 190, 0.16));
 }
 
@@ -171,7 +168,7 @@
   width: 80%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(0, 210, 190, 0.22), transparent 65%);
+  background: rgba(0, 210, 190, 0.22);
   filter: blur(40px);
   transform: translate(-50%, -50%);
   pointer-events: none;
@@ -255,8 +252,6 @@
   overflow: hidden;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
-  -webkit-mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
 }
 
 .tickerTrack {
@@ -324,7 +319,7 @@
   padding: 15px 16px;
   border: 1px solid var(--line);
   border-radius: 19px;
-  background: linear-gradient(150deg, rgba(17, 31, 36, 0.68), rgba(6, 12, 15, 0.74));
+  background: rgba(17, 31, 36, 0.68);
   backdrop-filter: blur(12px);
 }
 
@@ -437,9 +432,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 24px;
-  background:
-    radial-gradient(110% 90% at 10% 0%, color-mix(in srgb, var(--mode-accent) 12%, transparent), transparent 62%),
-    linear-gradient(158deg, #0f1b1f 0%, #070e11 100%);
+  background: color-mix(in srgb, var(--mode-accent) 8%, #0f1b1f);
   color: var(--chalk);
   text-align: left;
   isolation: isolate;
@@ -540,9 +533,7 @@
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--accent) 26%, var(--line));
   border-radius: 30px;
-  background:
-    radial-gradient(70% 100% at 0% 50%, color-mix(in srgb, var(--accent) 15%, transparent), transparent 70%),
-    linear-gradient(150deg, #0e1b1f 0%, #070d10 100%);
+  background: color-mix(in srgb, var(--accent) 8%, #0e1b1f);
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.26);
 }
 
@@ -553,21 +544,7 @@
   min-height: 300px;
   overflow: hidden;
   border-right: 1px solid color-mix(in srgb, var(--accent) 16%, transparent);
-  background:
-    radial-gradient(circle at 50% 55%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 65%),
-    repeating-linear-gradient(-48deg, transparent 0 24px, rgba(255, 255, 255, 0.015) 24px 25px);
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-    background-size: 32px 32px;
-    mask-image: radial-gradient(circle, black, transparent 78%);
-    -webkit-mask-image: radial-gradient(circle, black, transparent 78%);
-  }
+  background: color-mix(in srgb, var(--accent) 12%, #0b161a);
 }
 
 .spotlightRing,
@@ -690,18 +667,8 @@
   overflow: hidden;
   border: 1px solid rgba(46, 242, 214, 0.22);
   border-radius: 32px;
-  background:
-    radial-gradient(70% 120% at 100% 100%, rgba(0, 210, 190, 0.18), transparent 60%),
-    linear-gradient(115deg, rgba(0, 210, 190, 0.14) 0%, #0a1519 42%, #050b0d 100%);
+  background: color-mix(in srgb, var(--teal) 8%, #0a1519);
   isolation: isolate;
-
-  &::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: repeating-linear-gradient(-48deg, transparent 0 30px, rgba(255, 255, 255, 0.013) 30px 31px);
-  }
 }
 
 .ctaContent {
@@ -762,7 +729,7 @@
     width: 3px;
     height: 92px;
     border-radius: 999px;
-    background: linear-gradient(to bottom, transparent, rgba(46, 242, 214, 0.35), transparent);
+    background: rgba(46, 242, 214, 0.35);
     animation: speed-streak 3s linear infinite;
   }
 

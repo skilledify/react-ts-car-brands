@@ -53,10 +53,7 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100%;
-  background:
-    radial-gradient(1100px 760px at 78% -8%, rgba(0, 210, 190, 0.13), transparent 62%),
-    radial-gradient(860px 640px at -5% 36%, rgba(61, 139, 255, 0.09), transparent 65%),
-    var(--bg);
+  background: var(--bg);
   color: var(--chalk);
   font-family: var(--font-body);
   font-size: 16px;
@@ -135,7 +132,7 @@ ol {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(var(--teal-deep), #173c3a);
+  background: var(--teal-deep);
   border: 2px solid #050b0d;
   border-radius: 999px;
 }

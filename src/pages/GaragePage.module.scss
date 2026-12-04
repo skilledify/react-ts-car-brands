@@ -18,9 +18,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 30px;
-  background:
-    radial-gradient(70% 130% at 95% 0%, rgba(0, 210, 190, 0.13), transparent 60%),
-    linear-gradient(145deg, #0e1a1e 0%, #070d10 100%);
+  background: color-mix(in srgb, var(--teal) 8%, #0e1a1e);
 
   &::before {
     content: '';
@@ -31,14 +29,6 @@
     height: 320px;
     border: 1px solid rgba(46, 242, 214, 0.12);
     border-radius: 50%;
-    pointer-events: none;
-  }
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: repeating-linear-gradient(-48deg, transparent 0 34px, rgba(255, 255, 255, 0.012) 34px 35px);
     pointer-events: none;
   }
 }
@@ -164,7 +154,7 @@
     display: block;
     height: 100%;
     border-radius: inherit;
-    background: linear-gradient(90deg, var(--teal), var(--teal-bright));
+    background: var(--teal);
     box-shadow: 0 0 12px rgba(46, 242, 214, 0.4);
   }
 }
@@ -192,8 +182,6 @@
   gap: 4px;
   overflow-x: auto;
   scrollbar-width: none;
-  mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 26px), transparent 100%);
-  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 26px), transparent 100%);
 
   &::-webkit-scrollbar {
     display: none;

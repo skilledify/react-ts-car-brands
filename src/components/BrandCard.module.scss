@@ -10,9 +10,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 26px;
-  background:
-    radial-gradient(100% 64% at 18% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%),
-    linear-gradient(158deg, #101c20 0%, #081013 62%, #070d10 100%);
+  background: color-mix(in srgb, var(--accent) 10%, #101c20);
   color: var(--chalk);
   text-align: left;
   isolation: isolate;
@@ -20,19 +18,6 @@
     border-color 0.25s ease,
     box-shadow 0.3s ease;
   @include focus-ring;
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: repeating-linear-gradient(
-      -48deg,
-      transparent 0 22px,
-      rgba(255, 255, 255, 0.012) 22px 23px
-    );
-    pointer-events: none;
-  }
 
   @include hover {
     &:hover {
@@ -69,7 +54,7 @@
   width: 75%;
   height: 65%;
   border-radius: 50%;
-  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 28%, transparent), transparent 68%);
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
   filter: blur(28px);
   opacity: 0.55;
   transition:
@@ -87,22 +72,8 @@
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
   border-radius: 18px;
-  background:
-    radial-gradient(95% 120% at 50% 110%, color-mix(in srgb, var(--accent) 17%, transparent), transparent 66%),
-    linear-gradient(155deg, #0d1a1e 0%, #071013 100%);
+  background: color-mix(in srgb, var(--accent) 8%, #0d1a1e);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
-
-  &::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background-image:
-      linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
-    background-size: 26px 26px;
-    mask-image: radial-gradient(circle at center, black, transparent 78%);
-    -webkit-mask-image: radial-gradient(circle at center, black, transparent 78%);
-  }
 }
 
 .ghostLogo {

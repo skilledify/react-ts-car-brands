@@ -29,9 +29,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 32px;
-  background:
-    radial-gradient(70% 120% at 100% 0%, rgba(0, 210, 190, 0.14), transparent 62%),
-    linear-gradient(145deg, #0e1a1e 0%, #070d10 100%);
+  background: color-mix(in srgb, var(--teal) 8%, #0e1a1e);
 
   &::before {
     content: '';
@@ -42,14 +40,6 @@
     height: 580px;
     border: 1px solid rgba(46, 242, 214, 0.1);
     border-radius: 50%;
-    pointer-events: none;
-  }
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: repeating-linear-gradient(-48deg, transparent 0 32px, rgba(255, 255, 255, 0.013) 32px 33px);
     pointer-events: none;
   }
 }
@@ -125,7 +115,7 @@
     display: block;
     height: 100%;
     border-radius: inherit;
-    background: linear-gradient(90deg, var(--teal), var(--teal-bright));
+    background: var(--teal);
     box-shadow: 0 0 12px rgba(46, 242, 214, 0.4);
   }
 }
@@ -271,9 +261,7 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 20px;
-  background:
-    radial-gradient(100% 70% at 20% 0%, color-mix(in srgb, var(--badge-accent) 10%, transparent), transparent 65%),
-    linear-gradient(155deg, #0e1b1f 0%, #070e11 100%);
+  background: color-mix(in srgb, var(--badge-accent) 6%, #0e1b1f);
 
   h3 {
     margin-top: auto;
@@ -390,9 +378,7 @@
   padding: 15px 16px;
   border: 1px solid var(--line);
   border-radius: 18px;
-  background:
-    radial-gradient(90% 100% at 0% 0%, color-mix(in srgb, var(--country-accent) 8%, transparent), transparent 62%),
-    rgba(9, 18, 22, 0.6);
+  background: color-mix(in srgb, var(--country-accent) 4%, rgba(9, 18, 22, 0.6));
 }
 
 .countryHead {
@@ -482,9 +468,7 @@
   overflow: hidden;
   border: 1px solid rgba(46, 242, 214, 0.22);
   border-radius: 28px;
-  background:
-    radial-gradient(70% 120% at 100% 100%, rgba(0, 210, 190, 0.16), transparent 62%),
-    linear-gradient(115deg, rgba(0, 210, 190, 0.1) 0%, #0a1519 46%, #050b0d 100%);
+  background: color-mix(in srgb, var(--teal) 6%, #0a1519);
 
   h2 {
     margin-top: 8px;

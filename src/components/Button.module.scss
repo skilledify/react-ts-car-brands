@@ -62,7 +62,7 @@
     inset-block: -40%;
     left: 0;
     width: 34%;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    background: rgba(255, 255, 255, 0.3);
     transform: translateX(-120%) skewX(-18deg);
     opacity: 0;
   }
@@ -76,7 +76,7 @@
 }
 
 .primary {
-  background: linear-gradient(135deg, #6bffea 0%, var(--teal-bright) 24%, var(--teal) 62%, #00a896 100%);
+  background: var(--teal);
   color: #031311;
   box-shadow:
     0 12px 34px rgba(0, 210, 190, 0.28),
